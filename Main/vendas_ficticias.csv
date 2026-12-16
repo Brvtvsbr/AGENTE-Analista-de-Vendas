@@ -1,0 +1,91 @@
+Data,Vendedor,Produto,Quantidade,Valor_Unitario,Valor_Total
+2026-10-04,Carlos Silva,Licença Adicional,1,450.0,450.0
+2026-10-01,Carlos Silva,Software ERP Básico,4,1500.0,6000.0
+2026-11-27,Carlos Silva,Licença Adicional,3,450.0,1350.0
+2026-11-10,Carlos Silva,Software ERP Básico,4,1500.0,6000.0
+2026-10-10,Carlos Silva,Software ERP Básico,1,1500.0,1500.0
+2026-10-13,Carlos Silva,Suporte Premium Anual,4,1200.0,4800.0
+2026-10-31,Carlos Silva,Consultoria de Implantação,2,2800.0,5600.0
+2026-11-08,Carlos Silva,Consultoria de Implantação,2,2800.0,5600.0
+2026-11-03,Carlos Silva,Licença Adicional,3,450.0,1350.0
+2026-11-23,Carlos Silva,Licença Adicional,1,450.0,450.0
+2026-11-30,Carlos Silva,Suporte Premium Anual,2,1200.0,2400.0
+2026-10-31,Carlos Silva,Consultoria de Implantação,1,2800.0,2800.0
+2026-11-28,Carlos Silva,Suporte Premium Anual,1,1200.0,1200.0
+2026-11-26,Carlos Silva,Licença Adicional,1,450.0,450.0
+2026-10-26,Carlos Silva,Software ERP Básico,1,1500.0,1500.0
+2026-11-05,Carlos Silva,Software ERP Básico,4,1500.0,6000.0
+2026-11-06,Carlos Silva,Consultoria de Implantação,3,2800.0,8400.0
+2026-10-06,Carlos Silva,Software ERP Básico,3,1500.0,4500.0
+2026-10-28,Carlos Silva,Software ERP Básico,3,1500.0,4500.0
+2026-10-27,Carlos Silva,Licença Adicional,2,450.0,900.0
+2026-11-19,Carlos Silva,Consultoria de Implantação,1,2800.0,2800.0
+2026-11-28,Carlos Silva,Consultoria de Implantação,1,2800.0,2800.0
+2026-11-01,Carlos Silva,Suporte Premium Anual,4,1200.0,4800.0
+2026-11-16,Carlos Silva,Suporte Premium Anual,1,1200.0,1200.0
+2026-10-01,Carlos Silva,Suporte Premium Anual,3,1200.0,3600.0
+2026-10-31,Carlos Silva,Suporte Premium Anual,1,1200.0,1200.0
+2026-10-20,Carlos Silva,Consultoria de Implantação,4,2800.0,11200.0
+2026-10-14,Carlos Silva,Consultoria de Implantação,1,2800.0,2800.0
+2026-10-25,Carlos Silva,Suporte Premium Anual,4,1200.0,4800.0
+2026-11-15,Carlos Silva,Consultoria de Implantação,1,2800.0,2800.0
+2026-10-21,Mariana Costa,Suporte Premium Anual,2,1200.0,2400.0
+2026-10-10,Mariana Costa,Suporte Premium Anual,4,1200.0,4800.0
+2026-11-16,Mariana Costa,Licença Adicional,6,450.0,2700.0
+2026-11-07,Mariana Costa,Software ERP Básico,3,1500.0,4500.0
+2026-11-13,Mariana Costa,Consultoria de Implantação,6,2800.0,16800.0
+2026-10-02,Mariana Costa,Licença Adicional,3,450.0,1350.0
+2026-10-22,Mariana Costa,Suporte Premium Anual,6,1200.0,7200.0
+2026-11-29,Mariana Costa,Suporte Premium Anual,4,1200.0,4800.0
+2026-10-02,Mariana Costa,Suporte Premium Anual,5,1200.0,6000.0
+2026-10-30,Mariana Costa,Consultoria de Implantação,6,2800.0,16800.0
+2026-11-15,Mariana Costa,Licença Adicional,3,450.0,1350.0
+2026-11-30,Mariana Costa,Software ERP Básico,2,1500.0,3000.0
+2026-10-28,Mariana Costa,Software ERP Básico,4,1500.0,6000.0
+2026-10-24,Mariana Costa,Suporte Premium Anual,2,1200.0,2400.0
+2026-10-23,Mariana Costa,Suporte Premium Anual,4,1200.0,4800.0
+2026-11-12,Mariana Costa,Software ERP Básico,2,1500.0,3000.0
+2026-11-25,Mariana Costa,Consultoria de Implantação,4,2800.0,11200.0
+2026-10-18,Mariana Costa,Software ERP Básico,5,1500.0,7500.0
+2026-11-28,Mariana Costa,Licença Adicional,5,450.0,2250.0
+2026-10-13,Mariana Costa,Software ERP Básico,6,1500.0,9000.0
+2026-10-13,Mariana Costa,Consultoria de Implantação,6,2800.0,16800.0
+2026-10-13,Mariana Costa,Software ERP Básico,5,1500.0,7500.0
+2026-10-08,Mariana Costa,Licença Adicional,3,450.0,1350.0
+2026-11-12,Mariana Costa,Suporte Premium Anual,2,1200.0,2400.0
+2026-10-15,Mariana Costa,Consultoria de Implantação,3,2800.0,8400.0
+2026-10-13,Mariana Costa,Consultoria de Implantação,2,2800.0,5600.0
+2026-10-05,Mariana Costa,Suporte Premium Anual,5,1200.0,6000.0
+2026-11-08,Mariana Costa,Suporte Premium Anual,6,1200.0,7200.0
+2026-10-01,Mariana Costa,Licença Adicional,2,450.0,900.0
+2026-10-29,Mariana Costa,Suporte Premium Anual,4,1200.0,4800.0
+2026-10-11,Roberto Alves,Software ERP Básico,2,1500.0,3000.0
+2026-10-17,Roberto Alves,Licença Adicional,1,450.0,450.0
+2026-11-09,Roberto Alves,Suporte Premium Anual,2,1200.0,2400.0
+2026-10-19,Roberto Alves,Software ERP Básico,2,1500.0,3000.0
+2026-11-14,Roberto Alves,Consultoria de Implantação,1,2800.0,2800.0
+2026-10-22,Roberto Alves,Licença Adicional,2,450.0,900.0
+2026-10-31,Roberto Alves,Consultoria de Implantação,1,2800.0,2800.0
+2026-11-30,Roberto Alves,Software ERP Básico,1,1500.0,1500.0
+2026-10-12,Roberto Alves,Consultoria de Implantação,2,2800.0,5600.0
+2026-11-01,Roberto Alves,Software ERP Básico,2,1500.0,3000.0
+2026-10-28,Roberto Alves,Consultoria de Implantação,1,2800.0,2800.0
+2026-11-12,Roberto Alves,Licença Adicional,1,450.0,450.0
+2026-10-31,Roberto Alves,Consultoria de Implantação,2,2800.0,5600.0
+2026-11-11,Roberto Alves,Licença Adicional,1,450.0,450.0
+2026-11-20,Roberto Alves,Licença Adicional,1,450.0,450.0
+2026-10-14,Roberto Alves,Software ERP Básico,2,1500.0,3000.0
+2026-11-11,Roberto Alves,Consultoria de Implantação,1,2800.0,2800.0
+2026-11-21,Roberto Alves,Licença Adicional,2,450.0,900.0
+2026-10-03,Roberto Alves,Consultoria de Implantação,1,2800.0,2800.0
+2026-10-03,Roberto Alves,Suporte Premium Anual,2,1200.0,2400.0
+2026-11-21,Roberto Alves,Software ERP Básico,1,1500.0,1500.0
+2026-10-21,Roberto Alves,Consultoria de Implantação,1,2800.0,2800.0
+2026-11-10,Roberto Alves,Consultoria de Implantação,1,2800.0,2800.0
+2026-11-17,Roberto Alves,Consultoria de Implantação,2,2800.0,5600.0
+2026-11-14,Roberto Alves,Consultoria de Implantação,2,2800.0,5600.0
+2026-11-18,Roberto Alves,Software ERP Básico,2,1500.0,3000.0
+2026-10-30,Roberto Alves,Software ERP Básico,2,1500.0,3000.0
+2026-11-20,Roberto Alves,Consultoria de Implantação,2,2800.0,5600.0
+2026-10-26,Roberto Alves,Consultoria de Implantação,2,2800.0,5600.0
+2026-11-07,Roberto Alves,Software ERP Básico,2,1500.0,3000.0
